@@ -128,5 +128,3 @@ I'm always interested in collaborating, exchanging ideas, attending hackathons a
 
 ---
 *Stay curious. Keep learning. Build meaningful things.*
-You can click the Preview link to take a look at your changes.
---->
