@@ -127,7 +127,6 @@ I'm always interested in collaborating, exchanging ideas, attending hackathons a
 - [GitHub](https://github.com/IbuChibu)
 
 ---
-
 *Stay curious. Keep learning. Build meaningful things.*
 You can click the Preview link to take a look at your changes.
 --->
